@@ -1,0 +1,55 @@
+name: codealpha_fitness_tracker
+description: >-
+  FitTrack — a fitness tracker that logs workouts, steps and calories locally
+  with SQLite and visualises daily and weekly progress. CodeAlpha Task 3.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.5.0
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  fl_chart: ^1.3.2
+  font_awesome_flutter: ^11.0.0
+  google_fonts: ^9.0.0
+  flutter_animate: ^4.5.2
+  intl: ^0.20.2
+  flutter_svg: ^2.0.17
+  material_ui: ^1.13.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.3.5
+  flutter_launcher_icons: ^0.14.3
+  flutter_native_splash: ^2.4.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/illustrations/
+
+# Run: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#4F46E5"
+  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"
+  remove_alpha_ios: true
+
+# Run: dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#4F46E5"
+  image: assets/icon/splash_logo.png
+  color_dark: "#0F1222"
+  android_12:
+    color: "#4F46E5"
+    image: assets/icon/splash_logo.png
+    color_dark: "#0F1222"
